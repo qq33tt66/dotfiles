@@ -228,10 +228,11 @@ binds {
     // custom binding
 
     Mod+W {spawn "dms" "ipc" "call" "bar" "toggle" "index" "0";}
-    Mod+B {spawn "vivaldi";}
-    Mod+Shift+B {spawn "vivaldi" "-incognito";}
+    Mod+B {spawn "zen-browser";}
+    Mod+Shift+B {spawn "zen-browser" "--private-window";}
     Mod+Shift+E { spawn "nautilus"; }
-    Mod+E { spawn "ghostty" "-e" "fish" "-c" "y; exec fish"; }
+    Mod+E { spawn "ghostty" "-e" "zsh" "-ic" "y; exec zsh"; }
     Mod+N{spawn "dms" "ipc" "call" "notifications" "toggleDoNotDisturb";}
+    Mod+Backspace { spawn "dms" "ipc" "mpris" "playPause"; }
 }
 

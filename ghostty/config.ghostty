@@ -1,4 +1,4 @@
-theme = TokyoNight Storm
+theme = Flexoki Dark
 window-decoration = false
 font-family = CaskaydiaCove NFP
 font-size = 13
@@ -8,14 +8,12 @@ window-padding-x = 10
 window-padding-y = 10
 adjust-cell-height = +10%
 adjust-cell-width= +10%
-cursor-style = block
+cursor-style = bar 
 cursor-style-blink = false
 
 confirm-close-surface = false
 mouse-hide-while-typing = true
 copy-on-select = false
-keybind=alt+shift+j=increase_font_size:1.5
-keybind=alt+shift+k=decrease_font_size:1.5
 
 scrollback-limit = 10000
 
